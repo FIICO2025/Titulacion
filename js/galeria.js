@@ -1,0 +1,1 @@
+document.writeln('<div class="gallery">\r\n          <ul class="images">\r\n            <li class="show"><img src="images\/gal01.jpg" alt="simplistic 1" height="200"                width="950"><\/li>\r\n            <li><img src="images\/gal02.png" alt="simplistic 2" height="200" width="950"><\/li>\r\n          <\/ul>\r\n        <\/div>');
